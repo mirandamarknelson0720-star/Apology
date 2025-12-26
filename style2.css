@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom right, #ffe0ec, #fff5f8);
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 380px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+h1 {
+  color: #ff4d6d;
+}
+
+.message {
+  color: #444;
+  margin: 14px 0;
+  line-height: 1.6;
+}
+
+.highlight {
+  color: #ff4d6d;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+button {
+  margin-top: 18px;
+  padding: 10px 22px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  font-size: 15px;
+  border-radius: 22px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e63950;
+}
+
+.hidden {
+  display: none;
+  margin-top: 18px;
+  font-weight: bold;
+  color: #333;
+}
+.love-bg {
+  background: linear-gradient(to bottom right, #ff4d6d, #ffb6c1);
+  overflow: hidden;
+}
+
+.love-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.love-container h1 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.love-container h2 {
+  font-size: 20px;
+  font-weight: normal;
+}
+body {
+  overflow: hidden;
+}
